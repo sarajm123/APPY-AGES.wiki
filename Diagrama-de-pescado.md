@@ -1,0 +1,1 @@
+![Diagrama espina de pescado](https://sendeyo.com/updownload/file/script/44c549a743871dc8cedcf97cecb6bbd4.webp)
