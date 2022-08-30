@@ -1,1 +1,1 @@
-![]([![i.png](https://i.postimg.cc/ydqbX7Vw/i.png)](https://postimg.cc/nsk2nb9k))
+![](https://i.postimg.cc/ydqbX7Vw/i.png)
