@@ -1,2 +1,1 @@
-Welcome to the APPY-AGES wiki!
-https://sendeyo.com/updownload/file/script/75b7a9648eb90d04deb95c544e3d192d.webp
+![Diagrama espina de pescado](	https://s4.aconvert.com/convert/p3r68-cdx67/aqhje-0br1a.webp)
